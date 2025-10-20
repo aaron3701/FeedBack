@@ -1,0 +1,351 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('../images/jimmydean.jpg');
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center center; /* Centers the image in both directions */
+  overflow-x: hidden;
+}
+
+header {
+  background-color: #F4B365;
+  display: flex; /* Enables Flexbox */
+  justify-content: space-between; /* Ensures space between left, center, and right sections */
+  align-items: center; /* Vertically aligns items */
+  padding: 5px 5px; /* Adds padding around the header */
+}
+
+header a {
+  margin: 5px;
+  padding: 15px 20px;
+  text-decoration: none;
+  background-color: #e76f51;
+  color: white;
+  border-radius: 5px;
+}
+
+header a:hover, footer a:hover {
+  background-color: #d35400;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+/* Left section */
+.header-left {
+  display: flex;
+  flex: 0.8; /* Occupies space to push other sections apart */
+  padding-left: 20px;
+  
+}
+
+/* Center section */
+.header-center {
+  display: flex;
+  justify-content: center;
+  flex: 3; /* Occupies twice as much space as the left and right */
+  gap: 25px;
+}
+
+/* Right section */
+.header-right {
+  display: flex;
+  flex: 0.8; /* Occupies space to push center items */
+  justify-content: flex-end; /* Aligns items to the right */
+  padding-right: 20px;
+}
+
+.feedback-icon {
+width: 50px; /* Set the width of the image */
+height: auto; /* Maintain aspect ratio */
+vertical-align: middle; /* Aligns it with the text */
+margin: 0 20px; /* Add spacing around the icon */
+border-radius: 5px; /* Optional: Add rounded corners */
+display: inline-block; /* Ensure it doesn't inherit text styling */
+}
+
+#icon {
+background-color: transparent; /* Remove background */
+padding: 0; /* Remove padding */
+margin: 0; /* Adjust spacing as needed */
+border-radius: 0; /* Reset border radius */
+}
+
+#icon img{
+width:65px; /* Adjust icon size */
+height: auto; /* Maintain aspect ratio */
+display: inline-block;
+vertical-align: middle;
+
+}
+
+#icon:hover {
+background-color: transparent; /* Ensure no hover background for the icon */
+}
+
+.edit-profile {
+padding: 10px 20px; /* Adjust padding to change size */
+font-size: 1.2rem; /* Adjust text size */
+background-color: #e76f51; /* Same background as other buttons */
+color: white;
+border-radius: 5px; /* Optional: round corners */
+}
+
+/* Target the Log Out button */
+.logout-button {
+padding: 10px 20px; /* Adjust padding to change size */
+font-size: 1.2rem; /* Adjust text size */
+background-color: #e76f51; /* Same background as other buttons */
+color: white;
+border-radius: 5px; /* Optional: round corners */
+}
+  
+a{
+  text-decoration: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: 125%;
+}
+
+  .row{
+    display:flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  
+  .container{
+    max-width: 1800px ;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .center {
+    margin: 0 auto;
+    max-width: 400px;
+    padding: 2rem;
+    background-color: #f1f1f1;
+    border-radius: 15px;
+    margin-top:100px;
+  }
+  
+  .center h1{
+    text-align: center;
+    padding: 0 0 20px 0;
+    border-bottom: 1px solid silver;
+  }
+  
+  .center form{
+    padding: 0 40px;
+    box-sizing: border-box;
+  }
+  
+  form .txt_field{
+    position: relative;
+    border-bottom: 2px solid #adadad;
+    margin: 30px 0;
+  }
+  
+  .txt_field input{
+    width: 100%;
+    padding: 0 5px;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    background: none;
+    outline: none;
+  }
+  
+  .txt_field label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    color:#adadad;
+    transform: translateY(-50%);
+    font-size: 16px;
+    pointer-events: none;
+  
+  }
+  
+  .txt_field span::before{
+    content:'';
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #2691d9;
+    transition: .5s;
+  }
+  
+  .txt_field input:focus ~ label,
+  .txt_field input:valid ~ label{
+    top:-5px;
+    color: #2691d9;
+  }
+  
+  .txt_field input:focus ~ span::before,
+  .txt_field input:focus ~ span::before{
+    width: 100%;
+  }
+  
+  .pass{
+    margin: -5px 0 20px -15px;
+    color: blue;
+    cursor: pointer;
+  }
+  
+  .pass a{
+    color: blue;
+    font-size: 16px;
+  }
+  
+  .pass:hover{
+    text-decoration: underline;
+  }
+  
+  input[type="submit"]{
+    width:100%;
+    height:50px;
+    border: 1px solid;
+    background: #e76f51;
+    border-radius: 25px;
+    font-size:18px;
+    color: #e9f4fb;
+    font-weight: 700;
+    cursor: pointer;
+    outline: none;
+    
+  }
+  
+  input[type="submit"]:hover{
+    border-color: black;
+    transition: .5s;
+  }
+  
+  .signup_link{
+    margin:30px 0;
+    text-align: center;
+    font-size:16px;
+    color: #666666;
+  }
+  
+  .signup_link a{
+    color: #2691d9;
+    text-decoration: none;
+  }
+  
+  .signup_link a:hover{
+    text-decoration: underline;
+  }
+  
+  header a:hover, footer a:hover {
+    background-color: #d35400;
+  }
+  
+  main {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .highlight {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+  }
+  
+  .buttons {
+    margin: 20px 0;
+  }
+  
+  .buttons a {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: #2a9d8f;
+    border-radius: 5px;
+  }
+  
+  .buttons a:hover {
+    background-color: #21867a;
+  }
+  
+.footer {
+    margin-top: 30px;
+    background-color: #f4a261;
+    color: #000000; /* Black text color */
+    text-align: center;
+    padding: 20px 10px; /* Adds padding around the footer */
+    position: relative;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Icon Container */
+.icon-container {
+    margin-bottom: 10px; /* Adds space between icons and text */
+}
+
+.icon-container a {
+    margin: 0 10px; /* Adds spacing between icons */
+    display: inline-block;
+}
+
+.icon-container img {
+    width: 24px; /* Adjust size of the icons */
+    height: 24px;
+    vertical-align: middle;
+}
+
+/* Footer Links */
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #000000; /* Black text color */
+    margin: 0 15px; /* Adds space between links */
+    text-decoration: none; /* Removes underline from links */
+    font-weight: bold; /* Makes the text bold */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Underlines links on hover */
+}
+
+/* Copyright Text */
+.copyright {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #000000; /* Black text color */
+}
+  
+.error-message {
+  color: red; /* Highlight error in red */
+  font-size: 14px; /* Adjust font size */
+  text-align: center; /* Align the text */
+  margin-top: 10px; /* Add spacing above */
+  font-weight: bold; /* Make it bold for better visibility */
+}
+
+.wrapper {
+  
+  flex-direction: column;
+  min-height: 80vh; /* Ensures the wrapper spans the full height of the viewport */
+}

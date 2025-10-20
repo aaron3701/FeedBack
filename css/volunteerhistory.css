@@ -1,0 +1,330 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../images/jimmydean.jpg');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-position: center center; /* Centers the image in both directions */
+    overflow-x: hidden;
+  }
+  
+  header {
+    background-color: #F4B365;
+    display: flex; /* Enables Flexbox */
+    justify-content: space-between; /* Ensures space between left, center, and right sections */
+    align-items: center; /* Vertically aligns items */
+    padding: 5px 5px; /* Adds padding around the header */
+}
+
+header a:hover, footer a:hover {
+    background-color: #d35400;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+  }
+
+header a {
+    margin: 5px;
+    padding: 15px 20px;
+    text-decoration: none;
+    background-color: #e76f51;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Left section */
+.header-left {
+    display: flex;
+    flex: 0.8; /* Occupies space to push other sections apart */
+    padding-left: 20px;
+    
+}
+
+/* Center section */
+.header-center {
+    display: flex;
+    justify-content: center;
+    flex: 3; /* Occupies twice as much space as the left and right */
+    gap: 25px;
+}
+
+/* Right section */
+.header-right {
+    display: flex;
+    flex: 0.8; /* Occupies space to push center items */
+    justify-content: flex-end; /* Aligns items to the right */
+    padding-right: 20px;
+}
+
+.feedback-icon {
+  width: 50px; /* Set the width of the image */
+  height: auto; /* Maintain aspect ratio */
+  vertical-align: middle; /* Aligns it with the text */
+  margin: 0 20px; /* Add spacing around the icon */
+  border-radius: 5px; /* Optional: Add rounded corners */
+  display: inline-block; /* Ensure it doesn't inherit text styling */
+}
+
+#icon {
+  background-color: transparent; /* Remove background */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Adjust spacing as needed */
+  border-radius: 0; /* Reset border radius */
+}
+
+#icon img{
+  width:65px; /* Adjust icon size */
+  height: auto; /* Maintain aspect ratio */
+  display: inline-block;
+  vertical-align: middle;
+  
+}
+
+#icon:hover {
+  background-color: transparent; /* Ensure no hover background for the icon */
+}
+
+.edit-profile {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+}
+
+/* Target the Log Out button */
+.logout-button {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 125%;
+}
+
+/* Main Heading */
+/* Center and Style the h2 Heading */
+h2 {
+    text-align: center; /* Center the text inside the element */
+    color: #ffffff; /* White text for better contrast */
+    font-size: 2.5rem; /* Adjust font size for readability */
+    margin: 20px auto; /* Center horizontally with auto */
+    padding: 10px 20px; /* Add padding for breathing space */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Subtle shadow for text visibility */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    border-radius: 8px; /* Round the edges of the background */
+    width: fit-content; /* Shrink the width to the content size */
+    display: block; /* Treat it as a block element for centering */
+}
+
+
+/* Table Styling */
+.donation-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.donation-table thead {
+    background-color: #f4a261;
+    color: white;
+}
+
+.donation-table th,
+.donation-table td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.donation-table th {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.donation-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.donation-table tbody tr:nth-child(odd) {
+    background-color: #fff;
+}
+
+.donation-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.donation-table td {
+    font-size: 1.2rem;
+}
+
+/* Status */
+.status {
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 5px 10px;
+    display: inline-block;
+}
+
+.status-pending {
+    background-color: #E9CE00;
+    color: white;
+}
+
+.status-approved {
+    background-color: #099a4f;
+    color: white;
+}
+
+.status-cancelled {
+    background-color: #ff5151;
+    color: white;
+}
+
+.status-rejected {
+    background-color: #d9534f;
+    color: white;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .volunteer-table td, .volunteer-table th {
+        padding: 10px; /* Adjust padding for smaller screens */
+        font-size: 0.8rem; /* Adjust font size for readability */
+    }
+}
+
+
+
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    background-color: #f4a261;
+    color: #000000; /* Black text color */
+    text-align: center;
+    padding: 20px 10px; /* Adds padding around the footer */
+    position: relative;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures the wrapper spans the full height of the viewport */
+}
+
+.content {
+    flex: 1; /* Pushes the footer to the bottom when content is short */
+    padding: 20px;
+    text-align: center;
+}
+
+/* Icon Container */
+.icon-container {
+    margin-bottom: 10px; /* Adds space between icons and text */
+}
+
+.icon-container a {
+    margin: 0 10px; /* Adds spacing between icons */
+    display: inline-block;
+}
+
+.icon-container img {
+    width: 24px; /* Adjust size of the icons */
+    height: 24px;
+    vertical-align: middle;
+}
+
+/* Footer Links */
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #000000; /* Black text color */
+    margin: 0 15px; /* Adds space between links */
+    text-decoration: none; /* Removes underline from links */
+    font-weight: bold; /* Makes the text bold */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Underlines links on hover */
+}
+
+/* Copyright Text */
+.copyright {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #000000; /* Black text color */
+}
+
+/* Back Button */
+
+button, input[type="button"] {
+    padding: 15px 20px;
+    font-size: 14px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="button"], button {
+    background-color: #e76f51;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 15px 25px ;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    
+    margin: 10px;
+    
+}
+
+button[type="button"]:hover, button:hover {
+    background-color: #ff6600;
+}
+
+
+
+.notFound {
+    background-color: #f1f1f1;
+    color: red;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.status-column {
+    width: 150px; /* Set the desired fixed width */
+    text-align: center; /* Optional: Align text to center for better appearance */
+    word-wrap: break-word; /* Prevent content from overflowing */
+    white-space: nowrap; /* Prevent text wrapping */
+}
+
+.action-column{
+    min-width: 250px;
+  }
+

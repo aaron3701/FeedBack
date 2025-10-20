@@ -1,0 +1,158 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../images/jimmydean.jpg');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-position: center center; /* Centers the image in both directions */
+    overflow-x: hidden;
+  }
+  
+  header {
+    background-color: #F4B365;
+    display: flex; /* Enables Flexbox */
+    justify-content: space-between; /* Ensures space between left, center, and right sections */
+    align-items: center; /* Vertically aligns items */
+    padding: 5px 5px; /* Adds padding around the header */
+  }
+  
+  header a {
+    margin: 5px;
+    padding: 15px 20px;
+    text-decoration: none;
+    background-color: #e76f51;
+    color: white;
+    border-radius: 5px;
+  }
+  
+  
+  header a:hover, footer a:hover {
+      background-color: #d35400;
+      transform: scale(1.1);
+      transition: all 0.3s ease;
+    }
+  
+  /* Left section */
+  .header-left {
+    display: flex;
+    flex: 0.8; /* Occupies space to push other sections apart */
+    padding-left: 20px;
+    
+  }
+  
+  /* Center section */
+  .header-center {
+    display: flex;
+    justify-content: center;
+    flex: 3; /* Occupies twice as much space as the left and right */
+    gap: 25px;
+  }
+  
+  /* Right section */
+  .header-right {
+    display: flex;
+    flex: 0.8; /* Occupies space to push center items */
+    justify-content: flex-end; /* Aligns items to the right */
+    padding-right: 20px;
+  }
+  
+  .feedback-icon {
+  width: 50px; /* Set the width of the image */
+  height: auto; /* Maintain aspect ratio */
+  vertical-align: middle; /* Aligns it with the text */
+  margin: 0 20px; /* Add spacing around the icon */
+  border-radius: 5px; /* Optional: Add rounded corners */
+  display: inline-block; /* Ensure it doesn't inherit text styling */
+  }
+  
+  #icon {
+  background-color: transparent; /* Remove background */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Adjust spacing as needed */
+  border-radius: 0; /* Reset border radius */
+  transition: all 0.3s ease;
+  }
+  
+  #icon img{
+  width:65px; /* Adjust icon size */
+  height: auto; /* Maintain aspect ratio */
+  display: inline-block;
+  vertical-align: middle;
+  
+  }
+  
+  #icon:hover {
+  background-color: transparent; /* Ensure no hover background for the icon */
+  transform: scale(1.1);
+  }
+  
+  .edit-profile {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+  }
+  
+  /* Target the Log Out button */
+  .logout-button {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 125%;
+}
+
+.confirmation-box {
+    width: 500px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 30px;
+    min-height: 30vh;
+
+}
+.confirmation-box h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 30px;
+    margin-top: 50px;
+}
+.confirmation-box p {
+    color: #555;
+    margin: 10px 0;
+    font-size: 20px;
+    margin-top: 40px;
+}
+.confirmation-box button {
+    margin: 30px 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 40px;
+}
+.confirmation-box button:hover {
+    opacity: 0.9;
+}
+.btn-cancel {
+    background-color: #e74c3c;
+    color: white;
+}
+.btn-back {
+    background-color: orange;
+    color: white;
+}

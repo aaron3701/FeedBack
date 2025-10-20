@@ -1,0 +1,354 @@
+/* General Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('../images/jimmydean.jpg');
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center center; /* Centers the image in both directions */
+  overflow-x: hidden;
+}
+
+header {
+  background-color: #F4B365;
+  display: flex; /* Enables Flexbox */
+  justify-content: space-between; /* Ensures space between left, center, and right sections */
+  align-items: center; /* Vertically aligns items */
+  padding: 5px 5px; /* Adds padding around the header */
+}
+
+header a {
+  margin: 5px;
+  padding: 15px 20px;
+  text-decoration: none;
+  background-color: #e76f51;
+  color: white;
+  border-radius: 5px;
+}
+
+
+header a:hover, footer a:hover {
+    background-color: #d35400;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+  }
+
+/* Left section */
+.header-left {
+  display: flex;
+  flex: 0.8; /* Occupies space to push other sections apart */
+  padding-left: 20px;
+  
+}
+
+/* Center section */
+.header-center {
+  display: flex;
+  justify-content: center;
+  flex: 3; /* Occupies twice as much space as the left and right */
+  gap: 25px;
+}
+
+/* Right section */
+.header-right {
+  display: flex;
+  flex: 0.8; /* Occupies space to push center items */
+  justify-content: flex-end; /* Aligns items to the right */
+  padding-right: 20px;
+}
+
+.feedback-icon {
+width: 50px; /* Set the width of the image */
+height: auto; /* Maintain aspect ratio */
+vertical-align: middle; /* Aligns it with the text */
+margin: 0 20px; /* Add spacing around the icon */
+border-radius: 5px; /* Optional: Add rounded corners */
+display: inline-block; /* Ensure it doesn't inherit text styling */
+}
+
+#icon {
+background-color: transparent; /* Remove background */
+padding: 0; /* Remove padding */
+margin: 0; /* Adjust spacing as needed */
+border-radius: 0; /* Reset border radius */
+transition: all 0.3s ease;
+}
+
+#icon img{
+width:65px; /* Adjust icon size */
+height: auto; /* Maintain aspect ratio */
+display: inline-block;
+vertical-align: middle;
+
+}
+
+#icon:hover {
+background-color: transparent; /* Ensure no hover background for the icon */
+transform: scale(1.1);
+}
+
+.edit-profile {
+padding: 10px 20px; /* Adjust padding to change size */
+font-size: 1.2rem; /* Adjust text size */
+background-color: #e76f51; /* Same background as other buttons */
+color: white;
+border-radius: 5px; /* Optional: round corners */
+}
+
+/* Target the Log Out button */
+.logout-button {
+padding: 10px 20px; /* Adjust padding to change size */
+font-size: 1.2rem; /* Adjust text size */
+background-color: #e76f51; /* Same background as other buttons */
+color: white;
+border-radius: 5px; /* Optional: round corners */
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 125%;
+}
+
+/* Headings */
+h2 {
+    text-align: center; /* Center the text inside the element */
+    color: #ffffff; /* White text for better contrast */
+    font-size: 2.5rem; /* Adjust font size for readability */
+    margin: 20px auto; /* Center horizontally with auto */
+    padding: 10px 20px; /* Add padding for breathing space */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Subtle shadow for text visibility */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    border-radius: 8px; /* Round the edges of the background */
+    width: fit-content; /* Shrink the width to the content size */
+    display: block; /* Treat it as a block element for centering */
+}
+
+h3 {
+    text-align: center; /* Center the text inside the element */
+    color: #ffffff; /* White text for better contrast */
+    font-size: 1.5rem; /* Adjust font size for readability */
+    margin: 20px auto; /* Center horizontally with auto */
+    padding: 10px 20px; /* Add padding for breathing space */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Subtle shadow for text visibility */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    border-radius: 8px; /* Round the edges of the background */
+    width: fit-content; /* Shrink the width to the content size */
+    display: block; /* Treat it as a block element for centering */
+    
+    
+}
+
+body.light-theme h2, body.light-theme h3 {
+    color: #222222; /* Even darker color for very bright backgrounds */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15); /* Slightly more prominent shadow */
+}
+
+/* Tables */
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #ffffff; /* White table background */
+    border-radius: 8px; /* Smooth corners */
+    overflow: hidden;
+    margin:0 auto;
+    
+}
+
+th, td {
+    padding: 12px; /* Add more padding for better spacing */
+    text-align: left;
+    border: 2px solid black; /* Adds vertical and horizontal lines */
+    color: #333333; /* Dark text color for visibility on white background */
+}
+
+th {
+    background-color: #f4a261; /* Light gray for headers */
+    color: #333333; /* Dark text for table headers */
+    text-transform: uppercase; /* Make headers uppercase */
+    letter-spacing: 0.05em; /* Add slight spacing */
+}
+
+.delete-button {
+    padding: 10px 15px;
+    background-color: #e76f51; /* Original color */
+    color: white;
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    display: block; /* Ensures it can be centered */
+    margin: 0 auto; /* Center the button within the table cell */
+}
+
+/* Hover Effect */
+.delete-button:hover {
+    background-color: #d35400; /* Darker shade on hover */
+    transform: scale(1.1); /* Slightly enlarges the button on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds a shadow effect */
+}
+
+/* Highlight Alternating Rows */
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Slightly lighter for alternating rows */
+}
+
+/* Status Styling */
+.status {
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    display: inline-block;
+}
+
+.status.approved {
+    background-color: #099A4f; /* Green for approved */
+}
+
+.status.pending {
+    background-color: #E9CE00; /* Yellow for pending */
+}
+
+.status.rejected {
+    background-color: #d9534f; /* Red for rejected */
+}
+
+/* User Info Section */
+.user-info {
+    margin-top: 20px;
+    text-align: center; /* Center the dropdown form */
+}
+
+.user-info label {
+    text-align: center; /* Center the text inside the element */
+    color: #ffffff; /* White text for better contrast */
+    
+    padding: 10px 20px; /* Add padding for breathing space */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Subtle shadow for text visibility */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    border-radius: 8px; /* Round the edges of the background */
+    width: fit-content; /* Shrink the width to the content size */
+    
+}
+
+.user-info select {
+    padding: 10px;
+    margin-left: 10px;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    background-color: #3b3b3b;
+    color: #ffffff;
+}
+
+.user-info select:focus {
+    outline: none;
+    border-color: #007BFF; /* Highlight border on focus */
+}
+
+.user-info button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #007BFF;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.user-info button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* User Details Section */
+.user-info p {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.user-info a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+.user-info a:hover {
+    text-decoration: underline;
+}
+
+
+
+.footer {
+    margin-top: 30px;
+    background-color: #f4a261;
+    color: #000000; /* Black text color */
+    text-align: center;
+    padding: 20px 10px; /* Adds padding around the footer */
+    position: relative;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Icon Container */
+.icon-container {
+    margin-bottom: 10px; /* Adds space between icons and text */
+}
+
+.icon-container a {
+    margin: 0 10px; /* Adds spacing between icons */
+    display: inline-block;
+}
+
+.icon-container img {
+    width: 24px; /* Adjust size of the icons */
+    height: 24px;
+    vertical-align: middle;
+}
+
+/* Footer Links */
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #000000; /* Black text color */
+    margin: 0 15px; /* Adds space between links */
+    text-decoration: none; /* Removes underline from links */
+    font-weight: bold; /* Makes the text bold */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Underlines links on hover */
+}
+
+/* Copyright Text */
+.copyright {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #000000; /* Black text color */
+}
+
+tr a{
+    color: red;
+    padding: 0;
+}
+
+tr td a:hover {
+    text-decoration: underline; /* Example hover style */
+    color: #007BFF; /* Change color on hover */
+}
+
+.user-details-table {
+    width: 50%; /* Adjust table width */
+    
+    
+}
+
+

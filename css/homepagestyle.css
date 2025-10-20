@@ -1,0 +1,272 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../images/jimmydean.jpg');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-position: center center; /* Centers the image in both directions */
+    overflow-x: hidden;
+  }
+  
+  header {
+    background-color: #F4B365;
+    display: flex; /* Enables Flexbox */
+    justify-content: space-between; /* Ensures space between left, center, and right sections */
+    align-items: center; /* Vertically aligns items */
+    padding: 5px 5px; /* Adds padding around the header */
+}
+
+header a:hover, footer a:hover {
+  background-color: #d35400;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+header a {
+    margin: 5px;
+    padding: 15px 20px;
+    text-decoration: none;
+    background-color: #e76f51;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Left section */
+.header-left {
+    display: flex;
+    flex: 0.8; /* Occupies space to push other sections apart */
+    padding-left: 20px;
+    
+}
+
+/* Center section */
+.header-center {
+    display: flex;
+    justify-content: center;
+    flex: 3; /* Occupies twice as much space as the left and right */
+    gap: 25px;
+}
+
+/* Right section */
+.header-right {
+    display: flex;
+    flex: 0.8; /* Occupies space to push center items */
+    justify-content: flex-end; /* Aligns items to the right */
+    padding-right: 20px;
+}
+
+.feedback-icon {
+  width: 50px; /* Set the width of the image */
+  height: auto; /* Maintain aspect ratio */
+  vertical-align: middle; /* Aligns it with the text */
+  margin: 0 20px; /* Add spacing around the icon */
+  border-radius: 5px; /* Optional: Add rounded corners */
+  display: inline-block; /* Ensure it doesn't inherit text styling */
+}
+
+#icon {
+  background-color: transparent; /* Remove background */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Adjust spacing as needed */
+  border-radius: 0; /* Reset border radius */
+}
+
+#icon img{
+  width:65px; /* Adjust icon size */
+  height: auto; /* Maintain aspect ratio */
+  display: inline-block;
+  vertical-align: middle;
+  
+}
+
+#icon:hover {
+  background-color: transparent; /* Ensure no hover background for the icon */
+}
+
+.edit-profile {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+}
+
+/* Target the Log Out button */
+.logout-button {
+  padding: 10px 20px; /* Adjust padding to change size */
+  font-size: 1.2rem; /* Adjust text size */
+  background-color: #e76f51; /* Same background as other buttons */
+  color: white;
+  border-radius: 5px; /* Optional: round corners */
+}
+
+  a{
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 125%;
+  }
+
+  header a:hover, footer a:hover {
+    background-color: #d35400;
+  }
+
+  
+  
+  main {
+    font-size: 1.3rem ;
+    text-align: center;
+    line-height: 2;
+  }
+
+  h1{
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid silver;
+  background-color: #e76f51;
+  border-bottom: 100px;
+  margin-top: 50px;
+  display: inline-block
+  
+  }
+
+  .banner{
+    background-image: url('../images/zdonationpic2.png');
+    width: 100%;
+    height: 400px;
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-position: center center; /* Centers the image in both directions */
+  }
+
+  
+  
+  .highlight {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .content {
+    max-width: 1300px;
+    height: 500px auto;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+    margin-top: 50px;
+  }
+
+  .donationpic3 {
+    position: absolute; /* Position relative to the nearest positioned ancestor */
+    bottom: -930px; /* Distance from the bottom edge of the `.content` box */
+    right: 1300px; /* Distance from the right edge of the `.content` box */
+    width: 250px; /* Adjust the size of the image */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Optional: Add rounded corners */
+    
+  }
+
+  .donationpic4 {
+    position: absolute; /* Position relative to the nearest positioned ancestor */
+    bottom: -930px; /* Distance from the bottom edge of the `.content` box */
+    right: 350px; /* Distance from the right edge of the `.content` box */
+    width: 250px; /* Adjust the size of the image */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Optional: Add rounded corners */
+    
+  }
+  
+  .buttons {
+    margin: 20px 0;
+  }
+  
+  .buttons a {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: #f4a261;
+    border-radius: 50px;
+  }
+  
+  .buttons a:hover {
+    background-color: #d35400;
+  }
+
+  
+
+.footer {
+    margin-top: 30px;
+    background-color: #f4a261;
+    color: #000000; /* Black text color */
+    text-align: center;
+    padding: 20px 10px; /* Adds padding around the footer */
+    position: relative;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Icon Container */
+.icon-container {
+    margin-bottom: 10px; /* Adds space between icons and text */
+}
+
+.icon-container a {
+    margin: 0 10px; /* Adds spacing between icons */
+    display: inline-block;
+}
+
+.icon-container img {
+    width: 24px; /* Adjust size of the icons */
+    height: 24px;
+    vertical-align: middle;
+}
+
+/* Footer Links */
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #000000; /* Black text color */
+    margin: 0 15px; /* Adds space between links */
+    text-decoration: none; /* Removes underline from links */
+    font-weight: bold; /* Makes the text bold */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Underlines links on hover */
+}
+
+/* Copyright Text */
+.copyright {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #000000; /* Black text color */
+}
+
+.sdg2image{
+  /* width: 80%; */
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.sponsorsimage{
+  padding-bottom: 50px;
+}
+
+.sdg2{
+  text-decoration: none;
+  color: blue;
+  padding: 0;
+  font-size: 100%;
+}
+
+.sdg2:hover{
+  text-decoration: underline;
+}
